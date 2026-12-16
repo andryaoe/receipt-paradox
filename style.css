@@ -2044,3 +2044,63 @@ main {
     padding: 18px 14px !important;
   }
 }
+
+/* Fix jarak teks agar tidak menempel ke tepi card / section */
+.verdict-section,
+.section,
+.stats-section,
+.exposure-section,
+.dark-section,
+.research-section,
+.calculator-section,
+.regulatory-section,
+.scale-section,
+.myths-section,
+.final-section {
+  padding: 36px 28px !important;
+  margin-bottom: 20px !important;
+}
+
+.study-card,
+.reg-card,
+.myth-card,
+.chemical-card,
+.calculator-controls,
+.calculator-results,
+.scale-chart,
+.flow-step,
+.callout,
+.verdict-note,
+.important-note {
+  padding: 24px 22px !important;
+}
+
+@media (max-width: 800px) {
+  .verdict-section,
+  .section,
+  .stats-section,
+  .exposure-section,
+  .dark-section,
+  .research-section,
+  .calculator-section,
+  .regulatory-section,
+  .scale-section,
+  .myths-section,
+  .final-section {
+    padding: 26px 18px !important;
+  }
+
+  .study-card,
+  .reg-card,
+  .myth-card,
+  .chemical-card,
+  .calculator-controls,
+  .calculator-results,
+  .scale-chart,
+  .flow-step,
+  .callout,
+  .verdict-note,
+  .important-note {
+    padding: 20px 18px !important;
+  }
+}
